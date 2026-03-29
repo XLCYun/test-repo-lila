@@ -1,0 +1,504 @@
+[
+  {
+    "id": "2BFBJzyjD2aP84Xxpmu2",
+    "audit_id": "crawlable-anchors",
+    "task_id": null,
+    "title": "Links are not crawlable",
+    "description": "Search engines may use `href` attributes on links to crawl websites. Ensure that the `href` attribute of anchor elements links to an appropriate destination, so more pages of the site can be discovered. [Learn how to make links crawlable](https://support.google.com/webmasters/answer/9112205)",
+    "strategy": "mobile",
+    "score": 0.0,
+    "numeric_value": null,
+    "display_value": null,
+    "score_display_mode": "binary",
+    "explanation": null,
+    "error_message": null,
+    "warnings": [],
+    "details": {
+      "headings": [
+        {
+          "valueType": "node",
+          "key": "node",
+          "label": "Uncrawlable Link"
+        }
+      ],
+      "items": [
+        {
+          "node": {
+            "lhId": "1-104-A",
+            "selector": "header#top > div.site-buttons > div#clinput > a.link",
+            "path": "1,HTML,2,BODY,1,HEADER,1,DIV,1,DIV,0,A",
+            "nodeLabel": "header#top > div.site-buttons > div#clinput > a.link",
+            "boundingRect": {
+              "top": 0,
+              "right": 204,
+              "width": 56,
+              "height": 60,
+              "bottom": 60,
+              "left": 148
+            },
+            "type": "node",
+            "snippet": "<a class=\"link\" data-icon=\"\">"
+          }
+        }
+      ],
+      "type": "table"
+    },
+    "source": "pagespeed",
+    "category": "SEO"
+  },
+  {
+    "id": "K04MiVqA95iymCHJOz86",
+    "audit_id": "image-alt",
+    "task_id": null,
+    "title": "Image elements do not have `[alt]` attributes",
+    "description": "Informative elements should aim for short, descriptive alternate text. Decorative elements can be ignored with an empty alt attribute. [Learn more about the `alt` attribute](https://dequeuniversity.com/rules/axe/4.11/image-alt).",
+    "strategy": "mobile",
+    "score": 0.0,
+    "numeric_value": null,
+    "display_value": null,
+    "score_display_mode": "binary",
+    "explanation": null,
+    "error_message": null,
+    "warnings": [],
+    "details": {
+      "headings": [
+        {
+          "valueType": "node",
+          "subItemsHeading": {
+            "valueType": "node",
+            "key": "relatedNode"
+          },
+          "key": "node",
+          "label": "Failing Elements"
+        }
+      ],
+      "items": [
+        {
+          "node": {
+            "snippet": "<img class=\"ublog-post-image ublog-post-card__image\" width=\"400\" height=\"250\" src=\"https://image.lichess1.org/display?fmt=webp&amp;h=250&amp;op=thumbnail&amp;path=YDdpaJ…\">",
+            "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "path": "1,HTML,2,BODY,2,DIV,0,MAIN,6,DIV,0,DIV,1,A,0,SPAN,0,IMG",
+            "selector": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "type": "node",
+            "lhId": "1-22-IMG",
+            "nodeLabel": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "boundingRect": {
+              "top": 865,
+              "right": 411,
+              "width": 199,
+              "height": 124,
+              "bottom": 989,
+              "left": 212
+            }
+          }
+        },
+        {
+          "node": {
+            "snippet": "<img class=\"ublog-post-image ublog-post-card__image\" width=\"400\" height=\"250\" src=\"https://image.lichess1.org/display?fmt=webp&amp;h=250&amp;op=thumbnail&amp;path=2htAPJ…\">",
+            "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "path": "1,HTML,2,BODY,2,DIV,0,MAIN,6,DIV,0,DIV,2,A,0,SPAN,0,IMG",
+            "selector": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "type": "node",
+            "lhId": "1-23-IMG",
+            "nodeLabel": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "boundingRect": {
+              "top": 864,
+              "right": 623,
+              "width": 201,
+              "height": 126,
+              "bottom": 989,
+              "left": 422
+            }
+          }
+        },
+        {
+          "node": {
+            "snippet": "<img class=\"ublog-post-image ublog-post-card__image\" width=\"400\" height=\"250\" src=\"https://image.lichess1.org/display?fmt=webp&amp;h=250&amp;op=thumbnail&amp;path=dhvxPD…\">",
+            "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "path": "1,HTML,2,BODY,2,DIV,0,MAIN,6,DIV,0,DIV,3,A,0,SPAN,0,IMG",
+            "selector": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "type": "node",
+            "lhId": "1-24-IMG",
+            "nodeLabel": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "boundingRect": {
+              "top": 864,
+              "right": 834,
+              "width": 201,
+              "height": 126,
+              "bottom": 989,
+              "left": 633
+            }
+          }
+        },
+        {
+          "node": {
+            "snippet": "<img class=\"ublog-post-image ublog-post-card__image\" width=\"400\" height=\"250\" src=\"https://image.lichess1.org/display?fmt=webp&amp;h=250&amp;op=thumbnail&amp;path=i0MkhY…\">",
+            "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "path": "1,HTML,2,BODY,2,DIV,0,MAIN,6,DIV,0,DIV,4,A,0,SPAN,0,IMG",
+            "selector": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "type": "node",
+            "lhId": "1-25-IMG",
+            "nodeLabel": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "boundingRect": {
+              "top": 864,
+              "right": 1045,
+              "width": 201,
+              "height": 126,
+              "bottom": 989,
+              "left": 844
+            }
+          }
+        },
+        {
+          "node": {
+            "snippet": "<img class=\"ublog-post-image ublog-post-card__image\" width=\"400\" height=\"250\" src=\"https://image.lichess1.org/display?fmt=webp&amp;h=250&amp;op=thumbnail&amp;path=ng8Oz_…\">",
+            "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "path": "1,HTML,2,BODY,2,DIV,0,MAIN,6,DIV,0,DIV,5,A,0,SPAN,0,IMG",
+            "selector": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "type": "node",
+            "lhId": "1-26-IMG",
+            "nodeLabel": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "boundingRect": {
+              "top": 864,
+              "right": 1256,
+              "width": 201,
+              "height": 126,
+              "bottom": 989,
+              "left": 1055
+            }
+          }
+        },
+        {
+          "node": {
+            "snippet": "<img class=\"ublog-post-image ublog-post-card__image\" width=\"400\" height=\"250\" src=\"https://image.lichess1.org/display?fmt=webp&amp;h=250&amp;op=thumbnail&amp;path=cZ-E42…\">",
+            "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "path": "1,HTML,2,BODY,2,DIV,0,MAIN,6,DIV,0,DIV,7,A,0,SPAN,0,IMG",
+            "selector": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "type": "node",
+            "lhId": "1-27-IMG",
+            "nodeLabel": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "boundingRect": {
+              "top": 864,
+              "right": 1678,
+              "width": 201,
+              "height": 126,
+              "bottom": 989,
+              "left": 1477
+            }
+          }
+        },
+        {
+          "node": {
+            "snippet": "<img class=\"ublog-post-image ublog-post-card__image\" width=\"400\" height=\"250\" src=\"https://image.lichess1.org/display?fmt=webp&amp;h=250&amp;op=thumbnail&amp;path=L56m9q…\">",
+            "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "path": "1,HTML,2,BODY,2,DIV,0,MAIN,6,DIV,0,DIV,10,A,0,SPAN,0,IMG",
+            "selector": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "type": "node",
+            "lhId": "1-28-IMG",
+            "nodeLabel": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "boundingRect": {
+              "top": 864,
+              "right": 2311,
+              "width": 201,
+              "height": 126,
+              "bottom": 989,
+              "left": 2110
+            }
+          }
+        },
+        {
+          "node": {
+            "snippet": "<img class=\"ublog-post-image ublog-post-card__image\" width=\"400\" height=\"250\" src=\"https://image.lichess1.org/display?fmt=webp&amp;h=250&amp;op=thumbnail&amp;path=LhEyi0…\">",
+            "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "path": "1,HTML,2,BODY,2,DIV,0,MAIN,6,DIV,0,DIV,11,A,0,SPAN,0,IMG",
+            "selector": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "type": "node",
+            "lhId": "1-29-IMG",
+            "nodeLabel": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "boundingRect": {
+              "top": 864,
+              "right": 2522,
+              "width": 201,
+              "height": 126,
+              "bottom": 989,
+              "left": 2321
+            }
+          }
+        }
+      ],
+      "type": "table",
+      "debugData": {
+        "tags": [
+          "cat.text-alternatives",
+          "wcag2a",
+          "wcag111",
+          "section508",
+          "section508.22.a",
+          "TTv5",
+          "TT7.a",
+          "TT7.b",
+          "EN-301-549",
+          "EN-9.1.1.1",
+          "ACT",
+          "RGAAv4",
+          "RGAA-1.1.1"
+        ],
+        "type": "debugdata",
+        "impact": "critical"
+      }
+    },
+    "source": "pagespeed",
+    "category": "SEO"
+  },
+  {
+    "id": "S3gg5ac4ObimxjYrbhSC",
+    "audit_id": "crawlable-anchors",
+    "task_id": null,
+    "title": "Links are not crawlable",
+    "description": "Search engines may use `href` attributes on links to crawl websites. Ensure that the `href` attribute of anchor elements links to an appropriate destination, so more pages of the site can be discovered. [Learn how to make links crawlable](https://support.google.com/webmasters/answer/9112205)",
+    "strategy": "desktop",
+    "score": 0.0,
+    "numeric_value": null,
+    "display_value": null,
+    "score_display_mode": "binary",
+    "explanation": null,
+    "error_message": null,
+    "warnings": [],
+    "details": {
+      "headings": [
+        {
+          "valueType": "node",
+          "key": "node",
+          "label": "Uncrawlable Link"
+        }
+      ],
+      "items": [
+        {
+          "node": {
+            "lhId": "1-103-A",
+            "selector": "header#top > div.site-buttons > div#clinput > a.link",
+            "path": "1,HTML,2,BODY,1,HEADER,1,DIV,1,DIV,0,A",
+            "nodeLabel": "header#top > div.site-buttons > div#clinput > a.link",
+            "boundingRect": {
+              "top": 0,
+              "right": 1100,
+              "width": 58,
+              "height": 60,
+              "bottom": 60,
+              "left": 1042
+            },
+            "type": "node",
+            "snippet": "<a class=\"link\" data-icon=\"\">"
+          }
+        }
+      ],
+      "type": "table"
+    },
+    "source": "pagespeed",
+    "category": "SEO"
+  },
+  {
+    "id": "lKEmQruXPNkbMPUzI230",
+    "audit_id": "image-alt",
+    "task_id": null,
+    "title": "Image elements do not have `[alt]` attributes",
+    "description": "Informative elements should aim for short, descriptive alternate text. Decorative elements can be ignored with an empty alt attribute. [Learn more about the `alt` attribute](https://dequeuniversity.com/rules/axe/4.11/image-alt).",
+    "strategy": "desktop",
+    "score": 0.0,
+    "numeric_value": null,
+    "display_value": null,
+    "score_display_mode": "binary",
+    "explanation": null,
+    "error_message": null,
+    "warnings": [],
+    "details": {
+      "headings": [
+        {
+          "valueType": "node",
+          "subItemsHeading": {
+            "valueType": "node",
+            "key": "relatedNode"
+          },
+          "key": "node",
+          "label": "Failing Elements"
+        }
+      ],
+      "items": [
+        {
+          "node": {
+            "snippet": "<img class=\"ublog-post-image ublog-post-card__image\" width=\"400\" height=\"250\" src=\"https://image.lichess1.org/display?fmt=webp&amp;h=250&amp;op=thumbnail&amp;path=YDdpaJ…\">",
+            "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "path": "1,HTML,2,BODY,2,DIV,0,MAIN,6,DIV,0,DIV,1,A,0,SPAN,0,IMG",
+            "selector": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "type": "node",
+            "lhId": "1-22-IMG",
+            "nodeLabel": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "boundingRect": {
+              "top": 701,
+              "right": 770,
+              "width": 204,
+              "height": 127,
+              "bottom": 829,
+              "left": 566
+            }
+          }
+        },
+        {
+          "node": {
+            "snippet": "<img class=\"ublog-post-image ublog-post-card__image\" width=\"400\" height=\"250\" src=\"https://image.lichess1.org/display?fmt=webp&amp;h=250&amp;op=thumbnail&amp;path=2htAPJ…\">",
+            "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "path": "1,HTML,2,BODY,2,DIV,0,MAIN,6,DIV,0,DIV,2,A,0,SPAN,0,IMG",
+            "selector": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "type": "node",
+            "lhId": "1-23-IMG",
+            "nodeLabel": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "boundingRect": {
+              "top": 700,
+              "right": 991,
+              "width": 206,
+              "height": 129,
+              "bottom": 829,
+              "left": 786
+            }
+          }
+        },
+        {
+          "node": {
+            "snippet": "<img class=\"ublog-post-image ublog-post-card__image\" width=\"400\" height=\"250\" src=\"https://image.lichess1.org/display?fmt=webp&amp;h=250&amp;op=thumbnail&amp;path=dhvxPD…\">",
+            "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "path": "1,HTML,2,BODY,2,DIV,0,MAIN,6,DIV,0,DIV,3,A,0,SPAN,0,IMG",
+            "selector": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "type": "node",
+            "lhId": "1-24-IMG",
+            "nodeLabel": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "boundingRect": {
+              "top": 700,
+              "right": 1212,
+              "width": 206,
+              "height": 129,
+              "bottom": 829,
+              "left": 1006
+            }
+          }
+        },
+        {
+          "node": {
+            "snippet": "<img class=\"ublog-post-image ublog-post-card__image\" width=\"400\" height=\"250\" src=\"https://image.lichess1.org/display?fmt=webp&amp;h=250&amp;op=thumbnail&amp;path=i0MkhY…\">",
+            "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "path": "1,HTML,2,BODY,2,DIV,0,MAIN,6,DIV,0,DIV,4,A,0,SPAN,0,IMG",
+            "selector": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "type": "node",
+            "lhId": "1-25-IMG",
+            "nodeLabel": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "boundingRect": {
+              "top": 700,
+              "right": 1433,
+              "width": 206,
+              "height": 129,
+              "bottom": 829,
+              "left": 1227
+            }
+          }
+        },
+        {
+          "node": {
+            "snippet": "<img class=\"ublog-post-image ublog-post-card__image\" width=\"400\" height=\"250\" src=\"https://image.lichess1.org/display?fmt=webp&amp;h=250&amp;op=thumbnail&amp;path=ng8Oz_…\">",
+            "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "path": "1,HTML,2,BODY,2,DIV,0,MAIN,6,DIV,0,DIV,5,A,0,SPAN,0,IMG",
+            "selector": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "type": "node",
+            "lhId": "1-26-IMG",
+            "nodeLabel": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "boundingRect": {
+              "top": 700,
+              "right": 1653,
+              "width": 206,
+              "height": 129,
+              "bottom": 829,
+              "left": 1448
+            }
+          }
+        },
+        {
+          "node": {
+            "snippet": "<img class=\"ublog-post-image ublog-post-card__image\" width=\"400\" height=\"250\" src=\"https://image.lichess1.org/display?fmt=webp&amp;h=250&amp;op=thumbnail&amp;path=cZ-E42…\">",
+            "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "path": "1,HTML,2,BODY,2,DIV,0,MAIN,6,DIV,0,DIV,7,A,0,SPAN,0,IMG",
+            "selector": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "type": "node",
+            "lhId": "1-27-IMG",
+            "nodeLabel": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "boundingRect": {
+              "top": 700,
+              "right": 2095,
+              "width": 206,
+              "height": 129,
+              "bottom": 829,
+              "left": 1889
+            }
+          }
+        },
+        {
+          "node": {
+            "snippet": "<img class=\"ublog-post-image ublog-post-card__image\" width=\"400\" height=\"250\" src=\"https://image.lichess1.org/display?fmt=webp&amp;h=250&amp;op=thumbnail&amp;path=L56m9q…\">",
+            "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "path": "1,HTML,2,BODY,2,DIV,0,MAIN,6,DIV,0,DIV,10,A,0,SPAN,0,IMG",
+            "selector": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "type": "node",
+            "lhId": "1-28-IMG",
+            "nodeLabel": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "boundingRect": {
+              "top": 700,
+              "right": 2756,
+              "width": 206,
+              "height": 129,
+              "bottom": 829,
+              "left": 2551
+            }
+          }
+        },
+        {
+          "node": {
+            "snippet": "<img class=\"ublog-post-image ublog-post-card__image\" width=\"400\" height=\"250\" src=\"https://image.lichess1.org/display?fmt=webp&amp;h=250&amp;op=thumbnail&amp;path=LhEyi0…\">",
+            "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "path": "1,HTML,2,BODY,2,DIV,0,MAIN,6,DIV,0,DIV,11,A,0,SPAN,0,IMG",
+            "selector": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "type": "node",
+            "lhId": "1-29-IMG",
+            "nodeLabel": "div.carousel__track > a.ublog-post-card > span.ublog-post-card__top > img.ublog-post-image",
+            "boundingRect": {
+              "top": 700,
+              "right": 2977,
+              "width": 206,
+              "height": 129,
+              "bottom": 829,
+              "left": 2771
+            }
+          }
+        }
+      ],
+      "type": "table",
+      "debugData": {
+        "tags": [
+          "cat.text-alternatives",
+          "wcag2a",
+          "wcag111",
+          "section508",
+          "section508.22.a",
+          "TTv5",
+          "TT7.a",
+          "TT7.b",
+          "EN-301-549",
+          "EN-9.1.1.1",
+          "ACT",
+          "RGAAv4",
+          "RGAA-1.1.1"
+        ],
+        "type": "debugdata",
+        "impact": "critical"
+      }
+    },
+    "source": "pagespeed",
+    "category": "SEO"
+  }
+]

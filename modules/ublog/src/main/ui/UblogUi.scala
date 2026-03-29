@@ -21,7 +21,7 @@ final class UblogUi(helpers: Helpers, atomUi: AtomUi, modMenu: Context ?=> Frag)
       cls := "ublog-post-image",
       widthA := size(UblogPost.thumbnail).width,
       heightA := size(UblogPost.thumbnail).height,
-      alt := post.image.flatMap(_.alt)
+      alt := post.image.flatMap(_.alt).getOrElse(post.title)
     )(src := thumbnailUrl(post, size))
 
   def thumbnailUrl(post: UblogPost.BasePost, size: UblogPost.thumbnail.SizeSelector): Url =
