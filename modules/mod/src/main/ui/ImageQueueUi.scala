@@ -15,7 +15,7 @@ final class ImageQueueUi(helpers: Helpers, picfitUrl: PicfitUrl):
       flagged.currentPageResults.map: image =>
         div(
           a(image.context.map(href := _))(
-            img(src := picfitUrl.raw(image.id))
+            img(src := picfitUrl.raw(image.id), alt := "")
           ),
           div(cls := "image-queue--author")("by ", userIdLink(image.user.some)),
           div(cls := "image-queue--flag")(image.automod.flatMap(_.flagged)),

@@ -50,7 +50,7 @@ final class EventUi(helpers: Helpers)(modMenu: Context ?=> Frag):
     e.icon match
       case None => i(cls := "img", dataIcon := Icon.Mic)
       case Some(c) if c == EventForm.icon.broadcast => i(cls := "img", dataIcon := Icon.RadioTower)
-      case Some(c) => img(cls := "img", src := assetUrl(s"images/$c"))
+      case Some(c) => img(cls := "img", src := assetUrl(s"images/$c"), alt := "")
 
   def show(e: Event, description: Option[Html])(using Context) =
     Page(e.title)

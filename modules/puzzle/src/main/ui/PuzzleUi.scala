@@ -112,7 +112,7 @@ final class PuzzleUi(helpers: Helpers, val bits: PuzzleBits)(
             cls := "puzzle-themes__link",
             href := (pt.count > 0).option(langHref(url))
           )(
-            img(src := assetUrl(s"images/puzzle-themes/${iconFile(pt.theme.key)}.svg")),
+            img(src := assetUrl(s"images/puzzle-themes/${iconFile(pt.theme.key)}.svg"), alt := ""),
             span(
               h3(
                 pt.theme.name(),
@@ -124,7 +124,7 @@ final class PuzzleUi(helpers: Helpers, val bits: PuzzleBits)(
         ,
         (cat.value == "puzzle:origin").option(
           a(cls := "puzzle-themes__link", href := routes.Puzzle.ofPlayer())(
-            img(src := assetUrl("images/puzzle-themes/playerGames.svg")),
+            img(src := assetUrl("images/puzzle-themes/playerGames.svg"), alt := ""),
             span(
               h3(trans.puzzleTheme.playerGames()),
               span(trans.puzzleTheme.playerGamesDescription())
