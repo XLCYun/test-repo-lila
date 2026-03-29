@@ -83,7 +83,7 @@ final class RelayUi(helpers: Helpers)(
           ),
           div(cls := "relay-tour__header__image"):
             rt.tour.image.map: imgId =>
-              img(src := thumbnail.url(imgId, _.Size.Large))
+              img(src := thumbnail.url(imgId, _.Size.Large), alt := "")
         )
       ),
       st.aside(cls := "relay-tour__side")(div(cls := "relay-tour__side__preload"))
@@ -96,7 +96,8 @@ final class RelayUi(helpers: Helpers)(
           cls := "relay-image",
           widthA := size(RelayTour.thumbnail).width,
           heightA := size(RelayTour.thumbnail).height,
-          src := url(id, size)
+          src := url(id, size),
+          alt := ""
         )
     def fallback = iconTag(Icon.RadioTower)(cls := "relay-image--fallback")
     def url(id: ImageId, size: RelayTour.thumbnail.SizeSelector) =

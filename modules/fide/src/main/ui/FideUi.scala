@@ -103,6 +103,7 @@ final class FideUi(helpers: Helpers)(menu: String => Context ?=> Frag):
     def flag(id: lila.core.fide.Federation.Id, title: Option[String]) = img(
       cls := "flag",
       st.title := title.getOrElse(id.value),
+      alt := "",
       src := fideFedSrc(id)
     )
 
