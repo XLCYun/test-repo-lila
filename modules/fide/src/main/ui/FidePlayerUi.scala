@@ -107,7 +107,8 @@ final class FidePlayerUi(helpers: Helpers, fideUi: FideUi, picfitUrl: lila.memo.
                 link(cls := "player-intro__photo"):
                   player.photo
                     .fold(thumbnail.fallback(cls := "fide-players__photo fide-players__photo--fallback")):
-                      photo => img(src := thumbnail.url(photo.id, _.Small), cls := "fide-players__photo")
+                      photo =>
+                    img(src := thumbnail.url(photo.id, _.Small), cls := "fide-players__photo", alt := "")
                 ,
                 span(cls := "player-intro__info")(
                   link(cls := "player-intro__name")(titleTag(player.title), player.name),
@@ -158,7 +159,7 @@ final class FidePlayerUi(helpers: Helpers, fideUi: FideUi, picfitUrl: lila.memo.
       div(cls := "fide-player__header")(
         player.photo.map: photo =>
           div(cls := "fide-player__photo")(
-            img(src := thumbnail.url(photo.id, _.Medium)),
+            img(src := thumbnail.url(photo.id, _.Medium), alt := player.name),
             photo.credit.map: credit =>
               span(cls := "fide-player__photo__credit")("Credit: ", credit)
           ),
