@@ -978,5 +978,6 @@ GET   /assets/*file                    controllers.ExternalAssets.at(path="publi
 
 GET   /manifest.json                   controllers.Main.manifest
 GET   /robots.txt                      controllers.Main.robots
+GET   /sitemap.xml                     controllers.Main.sitemap
 
 GET   /*path                           controllers.User.redirect(path)

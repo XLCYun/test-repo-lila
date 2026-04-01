@@ -31,6 +31,7 @@ case class Page(
     csp: Option[Update[ContentSecurityPolicy]] = None,
     atomLinkTag: Option[Tag] = None,
     withHrefLangs: Option[LangPath] = None,
+    canonicalUrl: Option[Url] = None,
     flags: Set[PageFlags] = Set.empty,
     transform: Update[Frag] = identity,
     transformHead: Update[Frag] = identity
@@ -45,6 +46,8 @@ case class Page(
     if cond then copy(i18nModules = i18nModules.appendedAll(mods)) else this
   def graph(og: OpenGraph): Page = copy(openGraph = og.some)
   def graph(title: String, description: String, url: Url): Page = graph(OpenGraph(title, description, url))
+  def canonical(url: Url): Page = copy(canonicalUrl = url.some)
+  def canonical(url: Option[Url]): Page = copy(canonicalUrl = url)
   def flag(f: PageFlags.type => PageFlags, v: Boolean = true): Page =
     copy(flags = if v then flags + f(PageFlags) else flags - f(PageFlags))
   def css(keys: String*): Page = copy(cssKeys = cssKeys ::: keys.toList)

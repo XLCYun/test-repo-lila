@@ -64,6 +64,11 @@ final class Main(env: Env, assetsC: ExternalAssets) extends LilaController(env):
       then StaticContent.robotsTxt
       else "User-agent: *\nDisallow: /"
 
+  def sitemap = Anon:
+    Ok:
+      StaticContent.sitemap(env.net.domain.value)
+    .as("application/xml")
+
   def manifest = Anon:
     JsonOk:
       StaticContent.manifest(env.net)

@@ -20,3 +20,16 @@ def openGraph(graph: OpenGraph): List[Frag] =
     "type" -> `type`,
     "site_name" -> siteName
   ).map(tag) ::: image.map(i => tag("image", i.value)).toList
+
+def twitterCard(graph: OpenGraph): List[Frag] =
+  import graph.*
+  def tag(name: String, value: String) =
+    meta(
+      attr("name") := s"twitter:$name",
+      content := value
+    )
+  List(
+    "card" -> "summary_large_image",
+    "title" -> title,
+    "description" -> description
+  ).map(tag) ::: image.map(i => tag("image", i.value)).toList
