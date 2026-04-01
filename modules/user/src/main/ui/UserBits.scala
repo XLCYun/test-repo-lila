@@ -94,7 +94,7 @@ final class UserBits(helpers: Helpers):
       .map { case (perf, (cssClass, trophyTitle, imgPath)) =>
         a(href := routes.User.top(perf.key))(
           span(cls := cssClass, title := trophyTitle)(
-            img(src := assetUrl(imgPath))
+            img(src := assetUrl(imgPath), alt := trophyTitle)
           )
         )
       }

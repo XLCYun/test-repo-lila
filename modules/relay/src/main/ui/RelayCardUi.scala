@@ -16,7 +16,7 @@ final class RelayCardUi(helpers: Helpers, ui: RelayUi):
     )
   )
   private def image(t: RelayTour) = t.image.fold(ui.thumbnail.fallback(cls := "relay-card__image")): id =>
-    img(cls := "relay-card__image", src := ui.thumbnail.url(id, _.Size.Small))
+    img(cls := "relay-card__image", src := ui.thumbnail.url(id, _.Size.Small), alt := t.name.value)
 
   private def truncatedPlayers(t: RelayTour): Option[Frag] =
     t.info.players.map: players =>

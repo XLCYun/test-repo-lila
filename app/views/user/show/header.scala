@@ -176,7 +176,7 @@ object header:
                         span(cls := List("muted" -> hideTroll))(l),
                     profile.flagInfo.map: c =>
                       frag(
-                        img(cls := "flag", src := assetUrl(s"flags/${c.code}.png")),
+                        img(cls := "flag", src := assetUrl(s"flags/${c.code}.png"), alt := ""),
                         c.name
                       )
                   ),
