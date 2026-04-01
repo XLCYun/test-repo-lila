@@ -77,7 +77,10 @@ object page:
             raw("""<meta content="noindex, nofollow" name="robots">""")
           ,
           noTranslate,
+          p.canonicalUrl.map: url =>
+            link(rel := "canonical", href := url.value),
           p.openGraph.map(lila.web.ui.openGraph),
+          p.openGraph.map(lila.web.ui.twitterCard),
           p.atomLinkTag | dailyNewsAtom,
           (pref.bg == lila.pref.Pref.Bg.TRANSPARENT).option(pref.bgImgOrDefault).map { loc =>
             val url =
