@@ -89,6 +89,8 @@ object page:
           boardPreload,
           manifests,
           p.withHrefLangs.map(hrefLangs),
+          ui.websiteJsonLd,
+          p.structuredData,
           sitePreload(p.i18nModules, ctx.data.inquiry.isDefined.option(Esm("mod.inquiry")) :: allModules),
           lichessFontFaceCss,
           pieceSetImages.load(ctx.pref.currentPieceSet.name),

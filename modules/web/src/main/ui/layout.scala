@@ -86,6 +86,12 @@ final class layout(helpers: Helpers, assetHelper: lila.web.ui.AssetFullHelper)(
     style := "display:inline;width:34px;height:34px;vertical-align:top;margin-right:5px;vertical-align:text-top"
   )
 
+  def structuredData(data: lila.common.String.html.SafeJsonValue) = raw:
+    s"""<script type="application/ld+json">${data.value}</script>"""
+
+  val websiteJsonLd = raw:
+    """<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Lichess","alternateName":"lichess.org","url":"https://lichess.org/","description":"The free, no-ads, open source chess server.","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://lichess.org/search?q={search_term_string}"},"query-input":"required name=search_term_string"}}</script>"""
+
   val manifests = raw:
     """<link rel="manifest" href="/manifest.json">"""
 

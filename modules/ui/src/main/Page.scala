@@ -33,7 +33,8 @@ case class Page(
     withHrefLangs: Option[LangPath] = None,
     flags: Set[PageFlags] = Set.empty,
     transform: Update[Frag] = identity,
-    transformHead: Update[Frag] = identity
+    transformHead: Update[Frag] = identity,
+    structuredData: Option[Frag] = None
 ):
   def js(esm: Esm): Page = copy(modules = modules :+ esm.some)
   def js(esm: EsmList): Page = copy(modules = modules ::: esm)
@@ -57,6 +58,7 @@ case class Page(
     transformHead(head => frag(head, helper.imagePreload(url)))
   def preloadImage(url: Option[Url])(helper: AssetHelper): Page =
     url.fold(this)(preloadImage(_)(helper))
+  def structuredData(data: Frag): Page = copy(structuredData = data.some)
 
   // body stuff
   def body(b: Frag): Page = copy(body = b.some)

@@ -25,13 +25,43 @@ final class FaqUi(helpers: Helpers, sitePages: SitePages)(
       div(cls := "answer")(answer)
     )
 
+  private def faqPageJsonLd: Frag = raw:
+    val name = trf.frequentlyAskedQuestions.txt()
+    val mainEntity = List(
+      trf.whyIsLichessCalledLichess.txt(),
+      trf.howCanIContributeToLichess.txt(),
+      trf.areThereWebsitesBasedOnLichess.txt(),
+      trf.keyboardShortcuts.txt(),
+      trf.whenAmIEligibleRatinRefund.txt(),
+      trf.preventLeavingGameWithoutResigning.txt(),
+      trf.howCanIBecomeModerator.txt(),
+      trf.isCorrespondenceDifferent.txt(),
+      trf.howBulletBlitzEtcDecided.txt(),
+      trf.whatVariantsCanIplay.txt(),
+      trf.whatIsACPL.txt(),
+      trf.insufficientMaterial.txt(),
+      trf.discoveringEnPassant.txt(),
+      trf.threefoldRepetition.txt(),
+      trf.whichRatingSystemUsedByLichess.txt(),
+      trf.whatIsProvisionalRating.txt(),
+      trf.howDoLeaderoardsWork.txt(),
+      trf.whyAreRatingHigher.txt(),
+      trf.howToHideRatingWhilePlaying.txt(),
+      trf.connexionLostCanIGetMyRatingBack.txt(),
+      trf.enableDisableNotificationPopUps.txt(),
+      trf.enableAutoplayForSoundsQ.txt(),
+      trf.stopMyselfFromPlaying.txt()
+    )
+    s"""<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","name":"${name.replace("\"", "\\\"")}","mainEntity":${mainEntity.map(v => s"""{"@type":"Question","name":"${v.replace("\"", "\\\"")}"}""").mkString("[", ",", "]")}}</script>"""
+
   def apply(using Context) =
     sitePages
       .SitePage(
         title = "Frequently Asked Questions",
         active = "faq"
       )
-      .css("bits.faq"):
+      .css("bits.faq")
+      .structuredData(faqPageJsonLd):
         div(cls := "faq box box-pad")(
           h1(cls := "box__top")(trf.frequentlyAskedQuestions()),
           h2("Lichess"),
