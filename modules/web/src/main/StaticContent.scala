@@ -16,6 +16,15 @@ Disallow: /games/export/
 Disallow: /api/
 Disallow: /opening/config/
 Allow: /game/export/gif/thumbnail/
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
 """
 
   def manifest(net: NetConfig) =
