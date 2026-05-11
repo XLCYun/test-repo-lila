@@ -31,6 +31,50 @@ final class FaqUi(helpers: Helpers, sitePages: SitePages)(
         title = "Frequently Asked Questions",
         active = "faq"
       )
+      .transformHead: head =>
+        frag(
+          head,
+          raw:
+            s"""<script type="application/ld+json">
+              |{
+              |  "@context": "https://schema.org",
+              |  "@type": "FAQPage",
+              |  "mainEntity": [
+              |    {
+              |      "@type": "Question",
+              |      "name": "${trf.whyIsLichessCalledLichess.txt().escapeHtmlRaw}",
+              |      "acceptedAnswer": {
+              |        "@type": "Answer",
+              |        "text": "${trf.whyLiveLightLibre.txt().escapeHtmlRaw}"
+              |      }
+              |    },
+              |    {
+              |      "@type": "Question",
+              |      "name": "${trf.howCanIContributeToLichess.txt().escapeHtmlRaw}",
+              |      "acceptedAnswer": {
+              |        "@type": "Answer",
+              |        "text": "${trf.lichessPoweredByDonationsAndVolunteers.txt().escapeHtmlRaw}"
+              |      }
+              |    },
+              |    {
+              |      "@type": "Question",
+              |      "name": "${trf.whichRatingSystemUsedByLichess.txt().escapeHtmlRaw}",
+              |      "acceptedAnswer": {
+              |        "@type": "Answer",
+              |        "text": "${trf.ratingSystemUsedByLichess.txt().escapeHtmlRaw}"
+              |      }
+              |    },
+              |    {
+              |      "@type": "Question",
+              |      "name": "${trf.whatIsACPL.txt().escapeHtmlRaw}",
+              |      "acceptedAnswer": {
+              |        "@type": "Answer",
+              |        "text": "${trf.acplExplanation.txt().escapeHtmlRaw}"
+              |      }
+              |    }
+              |  ]
+              |}</script>"""
+        )
       .css("bits.faq"):
         div(cls := "faq box box-pad")(
           h1(cls := "box__top")(trf.frequentlyAskedQuestions()),
