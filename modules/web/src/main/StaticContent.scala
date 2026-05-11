@@ -16,6 +16,20 @@ Disallow: /games/export/
 Disallow: /api/
 Disallow: /opening/config/
 Allow: /game/export/gif/thumbnail/
+
+# Allow AI search engines to index public content
+User-agent: OAI-SearchBot
+Allow: /
+
+# Block AI training crawlers by default
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
 """
 
   def manifest(net: NetConfig) =
